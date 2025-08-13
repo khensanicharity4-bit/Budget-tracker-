@@ -1,0 +1,28 @@
+# student_report.py
+# Student Report Card Generator
+
+name = input("Enter student name: ")
+maths = float(input("Enter Maths marks: "))
+science = float(input("Enter Science marks: "))
+english = float(input("Enter English marks: "))
+
+average = (maths + science + english) / 3
+
+if average >= 75:
+    grade = "A"
+elif average >= 60:
+    grade = "B"
+elif average >= 50:
+    grade = "C"
+elif average >= 40:
+    grade = "D"
+else:
+    grade = "F"
+
+print("\n--- REPORT CARD ---")
+print(f"Student: {name}")
+print(f"Maths: {maths}")
+print(f"Science: {science}")
+print(f"English: {english}")
+print(f"Average Marks: {average:.2f}")
+print(f"Grade: {grade}")
